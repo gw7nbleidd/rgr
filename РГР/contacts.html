@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Контакты — Лист&Дом</title><link rel="stylesheet" href="style.css"><script defer src="script.js"></script></head>
+<body><a class="skip" href="#main">К содержанию</a>
+<header class="site-header"><div class="shell top">
+<a class="logo" href="index.html">Лист&Дом</a>
+<nav aria-label="Основное меню"><ul>
+<li><a href="index.html" >Главная</a></li><li><a href="about.html" >О нас</a></li>
+<li><a href="catalog.html" >Каталог</a></li><li><a href="gallery.html" >Галерея</a></li>
+<li><a href="contacts.html" aria-current="page">Контакты</a></li></ul></nav>
+<div class="header-actions"><a class="bag" href="catalog.html#basket">Корзина <span id="cart-count">0</span></a>
+<button type="button" class="theme" id="theme-toggle" aria-pressed="false">Тёмная тема</button></div></div></header><main id="main" class="shell">
+<section class="page-top"><p class="intro-label">Мы на связи</p><h1>Контакты и заявка</h1><p>Оставьте сообщение — демонстрационная форма проверит введённые данные прямо в браузере.</p></section>
+<div class="contacts-layout"><aside class="contact-info"><h2>Связаться с нами</h2><p><a href="mailto:hello@listdom.example">hello@listdom.example</a></p><p><a href="tel:+70000000000">+7 (000) 000-00-00</a></p><h3>Время ответа</h3><p>Пн–Пт, 10:00–18:00.</p><p style="font-weight:700">Контакты демонстрационные. Форма не отправляет данные на сервер.</p></aside>
+<section class="form-panel"><h2>Форма обратной связи</h2><form id="feedback" novalidate>
+<fieldset><legend>Ваши контакты</legend><div class="form-fields">
+<label>Имя<input type="text" name="name" required minlength="2" placeholder="Ваше имя"><small data-error="name"></small></label>
+<label>Email<input type="email" name="email" required placeholder="name@example.com"><small data-error="email"></small></label>
+<label>Телефон<input type="tel" name="phone" required pattern="[+]?[0-9]{10,15}" placeholder="+79991234567"><small data-error="phone"></small></label>
+<label>Тема<select name="subject" required><option value="">Выберите тему</option><option>Вопрос о растении</option><option>Уход и доставка</option><option>Другое</option></select><small data-error="subject"></small></label></div></fieldset>
+<fieldset><legend>Параметры заявки</legend><div class="form-fields">
+<label>Желаемая дата<input type="date" name="date"></label><label>Любимый оттенок<input type="color" name="color" value="#55785a"></label>
+<label class="wide">Бюджет: <output id="budget-value">3000 ₽</output><input type="range" name="budget" min="500" max="10000" step="500" value="3000"></label>
+<div class="wide"><span>Как с вами связаться?</span><div class="radios"><label><input type="radio" name="reply" value="email" required> Email</label><label><input type="radio" name="reply" value="phone"> Телефон</label></div><small data-error="reply"></small></div>
+<label class="wide">Файл (необязательно)<input type="file" name="attachment" accept="image/*,.pdf"><small data-error="attachment"></small></label>
+<label class="wide">Сообщение<textarea name="message" rows="4" required minlength="10" placeholder="Ваш вопрос или пожелание"></textarea><small data-error="message"></small></label></div></fieldset>
+<label class="agree"><input type="checkbox" name="agree" required> Согласен(на) на обработку данных в рамках демонстрации</label><small data-error="agree"></small>
+<button type="submit">Проверить и отправить</button><p id="form-status" role="status"></p></form></section></div>
+</main>
+<footer><div class="shell footer-inner"><strong>Лист&Дом</strong><p>Учебный проект о комнатных растениях, 2026.</p>
+<a href="mailto:hello@listdom.example">hello@listdom.example</a></div></footer>
+<dialog id="product-dialog" aria-label="Информация о растении"><div class="dialog-body"><button class="close outline" type="button">Закрыть ×</button><div id="modal-content"></div></div></dialog>
+<div class="toast" id="toast" role="status" hidden></div></body></html>

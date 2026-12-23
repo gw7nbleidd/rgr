@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Главная — Лист&Дом</title><link rel="stylesheet" href="style.css"><style>.intro-label{letter-spacing:.14em;text-transform:uppercase}</style><script defer src="script.js"></script></head>
+<body><a class="skip" href="#main">К содержанию</a>
+<header class="site-header"><div class="shell top">
+<a class="logo" href="index.html">Лист&Дом</a>
+<nav aria-label="Основное меню"><ul>
+<li><a href="index.html" aria-current="page">Главная</a></li><li><a href="about.html" >О нас</a></li>
+<li><a href="catalog.html" >Каталог</a></li><li><a href="gallery.html" >Галерея</a></li>
+<li><a href="contacts.html" >Контакты</a></li></ul></nav>
+<div class="header-actions"><a class="bag" href="catalog.html#basket">Корзина <span id="cart-count">0</span></a>
+<button type="button" class="theme" id="theme-toggle" aria-pressed="false">Тёмная тема</button></div></div></header><main id="main" class="shell">
+<section class="hero"><div class="hero-copy"><p class="intro-label">Комнатные растения и забота</p><h1>Больше зелени. Больше жизни.</h1>
+<p class="hero-description">Подберите растения для дома и офиса, узнайте, как за ними ухаживать, и создайте свой зелёный уголок.</p>
+<a class="button" href="catalog.html">Выбрать растение</a></div><figure class="hero-photo"><img src="images/hero.svg" alt="Иллюстрация комнатного растения"><figcaption>Коллекция «Городской сад»</figcaption></figure></section>
+<section class="categories"><h2>Что ищете?</h2><div class="category-grid">
+<a class="category-link" href="catalog.html?category=Для%20начинающих">Для начинающих <span>→</span></a>
+<a class="category-link" href="catalog.html?category=Декоративно-лиственные">Декоративно-лиственные <span>→</span></a>
+<a class="category-link" href="catalog.html?category=Компактные">Компактные <span>→</span></a></div></section>
+<section><div class="section-title"><h2>Популярные растения</h2><a href="catalog.html">Весь каталог →</a></div><div class="product-grid" id="featured"></div></section>
+<aside class="tip"><h2>Небольшой совет</h2><p>Перед покупкой оцените освещение в комнате и выберите место, где растению будет комфортно.</p></aside>
+</main>
+<footer><div class="shell footer-inner"><strong>Лист&Дом</strong><p>Учебный проект о комнатных растениях, 2026.</p>
+<a href="mailto:hello@listdom.example">hello@listdom.example</a></div></footer>
+<dialog id="product-dialog" aria-label="Информация о растении"><div class="dialog-body"><button class="close outline" type="button">Закрыть ×</button><div id="modal-content"></div></div></dialog>
+<div class="toast" id="toast" role="status" hidden></div></body></html>

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Каталог — Лист&Дом</title><link rel="stylesheet" href="style.css"><script defer src="script.js"></script></head>
+<body><a class="skip" href="#main">К содержанию</a>
+<header class="site-header"><div class="shell top">
+<a class="logo" href="index.html">Лист&Дом</a>
+<nav aria-label="Основное меню"><ul>
+<li><a href="index.html" >Главная</a></li><li><a href="about.html" >О нас</a></li>
+<li><a href="catalog.html" aria-current="page">Каталог</a></li><li><a href="gallery.html" >Галерея</a></li>
+<li><a href="contacts.html" >Контакты</a></li></ul></nav>
+<div class="header-actions"><a class="bag" href="catalog.html#basket">Корзина <span id="cart-count">0</span></a>
+<button type="button" class="theme" id="theme-toggle" aria-pressed="false">Тёмная тема</button></div></div></header><main id="main" class="shell">
+<section class="page-top"><p class="intro-label">Подберите зелёного друга</p><h1>Каталог растений</h1><p>Используйте поиск, категорию и сортировку, чтобы найти подходящий вариант.</p></section>
+<section class="filters" aria-label="Фильтры каталога"><label>Поиск<input id="product-search" type="search" placeholder="Название растения"></label>
+<label>Категория<select id="category"><option value="all">Все категории</option><option>Для начинающих</option><option>Декоративно-лиственные</option><option>Компактные</option></select></label>
+<label>Сортировка<select id="sort"><option value="default">По умолчанию</option><option value="asc">Сначала дешевле</option><option value="desc">Сначала дороже</option><option value="name">По названию</option></select></label></section>
+<div class="catalog-layout"><section><div class="section-title"><h2>Ассортимент</h2><span id="result-count"></span></div><div id="product-list" class="product-grid"></div><p id="no-results" hidden>Ничего не найдено.</p></section>
+<aside class="basket" id="basket"><h2>Корзина</h2><div id="cart-items"></div><p id="cart-empty">В корзине пока пусто.</p><div class="total"><span>Итого</span><strong id="cart-total">0 ₽</strong></div><button id="clear-cart" class="outline" type="button">Очистить</button><a class="button" href="contacts.html">Оставить заявку</a></aside></div>
+</main>
+<footer><div class="shell footer-inner"><strong>Лист&Дом</strong><p>Учебный проект о комнатных растениях, 2026.</p>
+<a href="mailto:hello@listdom.example">hello@listdom.example</a></div></footer>
+<dialog id="product-dialog" aria-label="Информация о растении"><div class="dialog-body"><button class="close outline" type="button">Закрыть ×</button><div id="modal-content"></div></div></dialog>
+<div class="toast" id="toast" role="status" hidden></div></body></html>

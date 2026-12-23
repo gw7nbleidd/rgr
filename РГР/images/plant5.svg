@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520">
+    <rect width="640" height="520" fill="#ece9df"/>
+    <circle cx="500" cy="100" r="72" fill="#c5c58d" opacity=".55"/>
+    <path d="M320 425 C300 300 330 210 320 100" stroke="#766b55" stroke-width="12" fill="none" stroke-linecap="round"/>
+    <path d="M318 310 C190 300 120 210 165 150 C245 140 315 215 318 310Z" fill="#6d7550"/>
+    <path d="M322 265 C420 250 510 165 485 105 C405 100 330 165 322 265Z" fill="#6d7550"/>
+    <path d="M320 385 C210 390 165 325 190 270 C265 260 320 320 320 385Z" fill="#c5c58d"/>
+    <path d="M322 365 C420 380 485 315 455 250 C385 245 330 305 322 365Z" fill="#c5c58d"/>
+    <path d="M320 430 L320 455" stroke="#766b55" stroke-width="9"/>
+    <path d="M230 455 Q320 425 410 455 L390 505 Q320 525 250 505Z" fill="#b87955"/>
+    <text x="32" y="52" font-family="Georgia,serif" font-size="30" fill="#26372b">Замиокулькас</text>
+    <text x="32" y="84" font-family="Arial,sans-serif" font-size="16" fill="#526354">стойкий зелёный друг</text>
+    </svg>
